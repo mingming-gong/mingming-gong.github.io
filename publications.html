@@ -12,35 +12,13 @@
     <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
 
     <script type="text/javascript">
-
-     $(function() {
-        document.getElementById("load_years").onclick = function() {
-            $("#includedContent").load("years.html"); 
-        };
+      $(function() {
+        $("#load_years").on("click", function() { $("#includedContent").load("years.html"); });
+        $("#load_topics").on("click", function() { $("#includedContent").load("topics.html"); });
+        $("#load_venues").on("click", function() { $("#includedContent").load("venues.html"); });
+        $("#load_top").on("click", function() { $("#includedContent").load("top.html"); });
+        $("#includedContent").load("years.html");
       });
-
-     $(function() {
-        document.getElementById("load_topics").onclick = function() {
-            $("#includedContent").load("topics.html"); 
-        };
-      });
-
-     $(function() {
-        document.getElementById("load_venues").onclick = function() {
-            $("#includedContent").load("venues.html"); 
-        };
-      });
-
-     $(function() {
-        document.getElementById("load_top").onclick = function() {
-            $("#includedContent").load("top.html"); 
-        };
-      });
-
-
-      $("document").ready(function() {
-            $("#includedContent").load("years.html"); 
-        }); 
     </script>
 
 </head>
