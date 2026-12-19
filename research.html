@@ -29,7 +29,7 @@
 <h1 style="margin-top: 0em">Research (Selected Topics)</h1>
 
 <p>
-Our group studies how to learn the mechanisms that generate data. Part of the work is theoretical: we ask when causal structure, causal effects or the parameters of a dynamical system can be identified from the data at hand. The other part builds models for vision, language and robotics, where these questions arise in practice.
+Our group studies how to learn the mechanisms that generate data. Part of the work is theoretical: we ask when causal structure or the parameters of a dynamical system can be identified from data. We also build generative and 3D models of the visual world. A current goal brings these lines of work together. We want to learn simulators for robot learning that respond to a robot's actions as the real world does, so that the gap between simulation and reality stays small.
 </p>
 <p>
 <a href="research.html#causal-discovery">Causal Discovery</a> |
@@ -223,12 +223,12 @@ Our group studies how to learn the mechanisms that generate data. Part of the wo
 
 <div>
     <h2><hr><a name="embodied"></a>Embodied AI, Robotics &amp; Human Motion</h2>
-    This newer direction applies our work on generative models and 3D vision to robots. Robot policies need large amounts of interaction data, and such data are expensive to collect. Mirage2Matter converts ordinary multi-view videos of a workspace into an editable simulation environment. Vision-language-action (VLA) models trained on the generated data narrow the gap with policies trained on real demonstrations. Other projects cover humanoid imitation from imperfect motion references and co-speech motion for robots. On the human side, we generate gestures from speech and estimate full-body motion from egocentric images. Earlier work with colleagues in engineering addressed perception and navigation for underwater vehicles.
+    Our robotics research extends our work on causality, dynamical systems, 3D vision and generative models to the problem of learning simulators. A policy trained in simulation often fails on a real robot, because the simulator does not reproduce the appearance and physics of the real scene. We aim to learn simulators with a small sim-to-real gap from ordinary data such as videos. Mirage2Matter is a first step. It converts multi-view videos of a workspace into an editable simulation environment, and vision-language-action (VLA) models trained on the generated data narrow the gap with policies trained on real demonstrations. Our identifiability results for dynamical systems show when physical parameters can be recovered from video. This is a precondition for a simulator that responds correctly to actions it has not seen. Other projects study humanoid imitation from imperfect motion references and co-speech motion for robots. On the human side, we generate gestures from speech and estimate full-body motion from egocentric images. Earlier work with colleagues in engineering addressed perception and navigation for underwater vehicles.
     <br>
     <br>
         <ul>
         <li><p>
-        Real-to-sim world simulation for robot learning [<A HREF="https://ieeexplore.ieee.org/document/11849457">IEEE T-RAL'26</A>]
+        Learned simulators and real-to-sim transfer [<A HREF="https://ieeexplore.ieee.org/document/11849457">IEEE T-RAL'26</A>]
         </p></li>
         <li><p>
         Vision-language-action models and navigation [<A HREF="">ECCV'26</A>][<A HREF="https://ieeexplore.ieee.org/document/11821016">IEEE T-RO'26</A>]
