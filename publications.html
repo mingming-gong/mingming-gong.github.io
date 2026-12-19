@@ -12,6 +12,7 @@
     <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
 
     <script type="text/javascript">
+      $.ajaxSetup({ cache: false });
       $(function() {
         $("#load_years").on("click", function() { $("#includedContent").load("years.html"); });
         $("#load_topics").on("click", function() { $("#includedContent").load("topics.html"); });
